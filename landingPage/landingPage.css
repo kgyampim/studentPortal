@@ -1,0 +1,65 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+.navbar{
+    background-color: #5498ba;
+    padding: 17px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.navbar .logo{
+    color: #fff;
+    font-size: 24px;
+    font-weight: bold;
+}
+.navbar ul{
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+.navbar li a{
+    color: #fff;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+}
+.navbar li a:hover{
+    color: #000;
+}
+.hero{
+    background-image:linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('Education Distance E-learning Online Learning Personal development concept.jpg');
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    flex-direction: column;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    color:#fff;
+}
+.hero h1{
+    font-size: 48px;
+    margin-bottom: 20px;
+} 
+.hero p{
+    font-size: 24px;
+    margin-bottom: 30px;
+}
+.hero .btn{
+    background-color: #5498ba;
+    color: #fff;
+    padding: 15px 30px;
+    text-decoration: none;
+    font-size: 18px;
+    border-radius: 5px;
+}
+.hero .btn:hover{
+    background-color: #000;
+    color: #fff;
+}

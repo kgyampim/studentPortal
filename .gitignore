@@ -1,0 +1,24 @@
+# Local secrets and configuration
+.env
+.env.*
+!.env.example
+
+# Local databases, exports, and logs
+*.sql.gz
+*.dump
+*.log
+
+# Uploaded student images and other runtime uploads
+/backend/uploads/profile-images/*
+!/backend/uploads/profile-images/.htaccess
+
+# Dependencies and local tooling
+/vendor/
+/node_modules/
+.idea/
+.vscode/
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+desktop.ini
